@@ -9,6 +9,18 @@ previous position.
 
 Time complexity: O(n)
 Space complexity: O(min(n, alphabet size))
+
+Examples:
+    >>> length_of_longest_substring("abcabcbb")
+    3
+    >>> length_of_longest_substring("bbbbb")
+    1
+    >>> length_of_longest_substring("pwwkew")
+    3
+    >>> length_of_longest_substring("dvdf")
+    3
+    >>> length_of_longest_substring("")
+    0
 """
 
 
@@ -22,3 +34,9 @@ def length_of_longest_substring(s: str) -> int:
         last_seen[char] = index
         best = max(best, index - start + 1)
     return best
+
+
+if __name__ == "__main__":
+    import doctest
+
+    doctest.testmod()

@@ -9,6 +9,16 @@ side and add the difference.
 
 Time complexity: O(n)
 Space complexity: O(1)
+
+Examples:
+    >>> trap([0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1])
+    6
+    >>> trap([4, 2, 0, 3, 2, 5])
+    9
+    >>> trap([])
+    0
+    >>> trap([1, 2, 3])
+    0
 """
 
 
@@ -26,3 +36,9 @@ def trap(height: list[int]) -> int:
             water += right_max - height[right]
             right -= 1
     return water
+
+
+if __name__ == "__main__":
+    import doctest
+
+    doctest.testmod()
