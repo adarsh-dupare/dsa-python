@@ -8,6 +8,20 @@ the stack must be the matching opening bracket.
 
 Time complexity: O(n)
 Space complexity: O(n)
+
+Examples:
+    >>> is_valid("()")
+    True
+    >>> is_valid("()[]{}")
+    True
+    >>> is_valid("([)]")
+    False
+    >>> is_valid("{[]}")
+    True
+    >>> is_valid("(")
+    False
+    >>> is_valid("")
+    True
 """
 
 
@@ -23,3 +37,9 @@ def is_valid(s: str) -> bool:
         else:
             return False
     return not stack
+
+
+if __name__ == "__main__":
+    import doctest
+
+    doctest.testmod()

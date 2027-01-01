@@ -7,6 +7,14 @@ head, then attach the remaining part of the other list.
 
 Time complexity: O(n + m)
 Space complexity: O(1)
+
+Examples:
+    >>> to_list(merge_two_lists(build_list([1, 2, 4]), build_list([1, 3, 4])))
+    [1, 1, 2, 3, 4, 4]
+    >>> to_list(merge_two_lists(None, build_list([0])))
+    [0]
+    >>> to_list(merge_two_lists(None, None))
+    []
 """
 
 from __future__ import annotations
@@ -50,3 +58,9 @@ def to_list(head: ListNode | None) -> list[int]:
         result.append(head.val)
         head = head.next
     return result
+
+
+if __name__ == "__main__":
+    import doctest
+
+    doctest.testmod()
